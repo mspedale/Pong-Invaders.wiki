@@ -15,4 +15,6 @@ Links:
 
 [Technical](https://github.com/mspedale/Pong-Invaders/wiki/Technical)  (Covers the technical aspects of Pong Invaders)
 
+[Credits](https://github.com/mspedale/Pong-Invaders/wiki/Credits) (Covers the credits for those who contributed to this project)
+
 More to come...
