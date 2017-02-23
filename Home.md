@@ -1,0 +1,14 @@
+![](http://i.imgur.com/KafYt2b.png)
+
+Welcome to the Pong Invaders wiki!
+
+This Wiki details the gameplay, story, internal data structures, technical mechanisms, concept art, mockups, music, etc. of Pong Invaders, Bit Junkie's game developed for CSC 4263/ART 4240 taught by Dr. Kooima in the Spring 2017 semester.
+
+
+Links:
+
+[Gameplay]()   (Covers gameplay mechanics, controls, objectives, etc.)
+[Story]()      (Covers the game world and lore behind Pong Invaders)
+[Assets]()     (Covers the concept art, in-game assets, and music in Pong Invaders)
+[Technical]()  (Covers the technical aspects of Pong Invaders)
+More to come...
