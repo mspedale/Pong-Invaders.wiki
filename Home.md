@@ -1,4 +1,4 @@
-![](http://i.imgur.com/KafYt2b.png)
+![](http://i.imgur.com/LyOKarO.png)
 
 Welcome to the Pong Invaders wiki!
 
@@ -8,7 +8,10 @@ This Wiki details the gameplay, story, internal data structures, technical mecha
 Links:
 
 [Gameplay]()   (Covers gameplay mechanics, controls, objectives, etc.)
+
 [Story]()      (Covers the game world and lore behind Pong Invaders)
+
 [Assets]()     (Covers the concept art, in-game assets, and music in Pong Invaders)
+
 [Technical]()  (Covers the technical aspects of Pong Invaders)
 More to come...
