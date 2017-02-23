@@ -9,10 +9,10 @@ Links:
 
 [Gameplay](https://github.com/mspedale/Pong-Invaders/wiki/Gameplay)   (Covers gameplay mechanics, controls, objectives, etc.)
 
-[Story]()      (Covers the game world and lore behind Pong Invaders)
+[Story](https://github.com/mspedale/Pong-Invaders/wiki/Story)      (Covers the game world and lore behind Pong Invaders)
 
-[Assets]()     (Covers the concept art, in-game assets, and music in Pong Invaders)
+[Assets](https://github.com/mspedale/Pong-Invaders/wiki/Assets)     (Covers the concept art, in-game assets, and music in Pong Invaders)
 
-[Technical]()  (Covers the technical aspects of Pong Invaders)
+[Technical](https://github.com/mspedale/Pong-Invaders/wiki/Technical)  (Covers the technical aspects of Pong Invaders)
 
 More to come...
