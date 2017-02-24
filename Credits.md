@@ -2,15 +2,15 @@
 
 This page lists the credits of those who contributed to the Pong Invaders project.
 
-Jonah Knickles (CSC): Programmer
+[Jonah Knickles](https://github.com/jknick1) (CSC): Programmer
 
-Tatyana Lee (ART): Artist
+[Tatyana Lee](https://github.com/Tatyanalee1) (ART): Artist
 
-Cameron Moore (CSC): Lead Designer, Programmer
+[Cameron Moore](https://github.com/Mayor-Cam) (CSC): Lead Designer, Programmer
 
-Matthew Spedale (CSC): Team Leader, Sound & Music Designer
+[Matthew Spedale](https://github.com/mspedale) (CSC): Team Leader, Sound & Music Designer
 
-Jeffery Tolliver (CSC): Programmer, Sound & Music Designer
+[Jeffery Tolliver](https://github.com/jtolli2) (CSC): Programmer, Sound & Music Designer
 
 Patrick Richardson: Bit Junkie Logo Designer
 
