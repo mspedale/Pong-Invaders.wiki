@@ -17,4 +17,3 @@ Links:
 
 [Credits](https://github.com/mspedale/Pong-Invaders/wiki/Credits) (Covers the credits for those who contributed to this project)
 
-More to come...
