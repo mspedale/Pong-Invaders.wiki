@@ -8,6 +8,4 @@ This page covers the concept art, in-game assets, and music in Pong Invaders
 
 [Music:](https://github.com/mspedale/Pong-Invaders/wiki/Music) Page covering the music of Pong Invaders.
 
-More to come...
-
 [Back to Main Page](https://github.com/mspedale/Pong-Invaders/wiki)
