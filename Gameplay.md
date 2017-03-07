@@ -31,7 +31,7 @@ Each player's objective is twofold:
 2) You and your opponent's mothership's shield is temporarily disabled in the same way that you would score a point in a traditional game of pong; get the ball past your opponent's paddle.
 
 
-##Offensive strategies:#
+##Offensive Strategies:#
 The key to victory is to deal enough damage to the opposing player’s mothership to destroy it.  Just being good at Pong isn’t enough; you must capitalize on each opportunity to strike!  Will you save your Mothership ability for when your opponent is vulnerable, or will you use it to make your opponent vulnerable?
 
 ##Defensive Strategies:#
