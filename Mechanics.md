@@ -1,1 +1,1 @@
-[Back to Gameplay page](https://github.com/mspedale/Pong-Invaders/wiki/Gameplay)
+[Back to Gameplay Page](https://github.com/mspedale/Pong-Invaders/wiki/Gameplay)
