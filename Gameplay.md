@@ -2,7 +2,7 @@
 
 This page covers gameplay mechanics, controls, objectives, etc.
 
-[Mechanics:](https://github.com/mspedale/Pong-Invaders/wiki/Mechanics) Covers the gameplay mechanics.
+[Mechanics:](https://github.com/mspedale/Pong-Invaders/wiki/Mechanics
 
 The basics:
 Every match starts out with “space invader” enemies on both sides, with the ball in the middle.  The ball is inert until the players shoot it enough to free it from containment.  
@@ -17,17 +17,20 @@ Special enemies/boxes that contain power-ups will appear on the field at certain
 
 There will be two kinds of power-ups: Gun upgrades and mothership abilities.  Gun upgrades take effect immediately, and will upgrade traits like rate of fire, projectile speed/size, etc.  Mothership abilities will be saved and used on the player’s command, and will entail things like summoning more space invaders, repairing the player’s paddle, granting the paddle temporary invincibility, or a large attack from the mothership itself.
 
-[Controls:](https://github.com/mspedale/Pong-Invaders/wiki/Controls) Covers the control schemes.
+[Controls:](https://github.com/mspedale/Pong-Invaders/wiki/Controls)
 
 The players will be able to move their paddle left and right. (If it provides a positive effect on gameplay, we'll also allow limited up-and-down movement).  They will also have two button controls:  Firing projectiles and using their saved mothership ability.
 
 While the analog movement of the paddle would be best suited to a mouse, track-ball, or knob, these each have their own hurtles to overcome, since the game will run on PC.  The current plan is to implement dual-analog gamepad controls.  Each individual stick controls movement identically, but their inputs compound on each other.  This way, the player will have a reasonably wide range of precision and speed.
 
-[Objectives:](https://github.com/mspedale/Pong-Invaders/wiki/Objectives) Covers the objectives.
+[Objectives:](https://github.com/mspedale/Pong-Invaders/wiki/Objectives)
 
 Each player's objective is twofold:
+
 1) Your main objective is to destroy the enemy's mothership, which resides behind their paddle, on the opposite side of your own paddle and mothership. Projectiles from your paddle, your space invaders, and other special abilities are what you use to deal damage, BUT you can only deal damage while your enemy's shield is disabled.
+
 2) You and your opponent's mothership's shield is temporarily disabled in the same way that you would score a point in a traditional game of pong; get the ball past your opponent's paddle.
+
 
 Offensive strategies:  
 The key to victory is to deal enough damage to the opposing player’s mothership to destroy it.  Just being good at Pong isn’t enough; you must capitalize on each opportunity to strike!  Will you save your Mothership ability for when your opponent is vulnerable, or will you use it to make your opponent vulnerable?
