@@ -1,4 +1,4 @@
-[Back to Assets](https://github.com/mspedale/Pong-Invaders/wiki/Assets)
+[Back to Assets Page](https://github.com/mspedale/Pong-Invaders/wiki/Assets)
 
 This page covers the music of Pong Invaders.
 
