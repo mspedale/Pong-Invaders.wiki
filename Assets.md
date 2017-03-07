@@ -2,7 +2,7 @@
 
 This page covers the concept art, in-game assets, and music in Pong Invaders
 
-[Concept Art:](https://github.com/mspedale/Pong-Invaders/wiki/Concept_Art) Page with the initial Pong Invaders storyboard.
+[Concept Art:](https://github.com/mspedale/Pong-Invaders/wiki/Concept-Art) Page with the initial Pong Invaders storyboard.
 
 [Storyboard:](https://github.com/mspedale/Pong-Invaders/wiki/Storyboard) Page with the initial Pong Invaders storyboard.
 
