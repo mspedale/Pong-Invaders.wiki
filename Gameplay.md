@@ -8,6 +8,8 @@ This page covers gameplay mechanics, controls, objectives, etc.
 
 [Objectives:](https://github.com/mspedale/Pong-Invaders/wiki/Objectives) Covers the objectives.
 
-More to come...
+
+
+
 
 [Back to Main Page](https://github.com/mspedale/Pong-Invaders/wiki)
