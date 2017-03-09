@@ -8,10 +8,10 @@ This page covers the game world and lore behind Pong Invaders.
 The story of two planets whose destinies would become intertwined
 
 ##The Allans:##
-Intro to planet Allan
+Planet Allan is home to the Allans, a race of strong, but mild-natured creatures
 
 ##The Tomo:##
-Intro to planet Tomo
+Planet Tomo is home to the Tomo, a race of very skilled intelligent creatures .
 
 --------------------------------------------------------------------------------------------------------------------------
 
