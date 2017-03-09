@@ -5,8 +5,11 @@ This page covers the game world and lore behind Pong Invaders.
 --------------------------------------------------------------------------------------------------------------------------
 
 #**In the Beginning:**#
+The story of two planets whose destinies would become intertwined
 
 ##The Allens:##
+
+##The Tomo:##
 
 --------------------------------------------------------------------------------------------------------------------------
 
