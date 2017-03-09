@@ -31,21 +31,24 @@ The Tomo discovered the planet of Allan and sent their elite to claim Allan
 Despite the superior technology of the Tomo, the Allans overwhelmed the initial group of Tomo 
 
 ##The Standstill:##
-
+Increased reinforcements of Tomo met with the Allans' adoption of Tomo technology. Both planets were subject to invasion and eventually neither side could make any headway
 
 --------------------------------------------------------------------------------------------------------------------------
 
 #**Memories:**#
 
 ##Restoration of Peace:##
+Both planets' resources dwindled so an armistice had been made to prevent both races from further suffering
 
 ##Lessons From the Past:##
+Years after the armistice, Allans and Tomo left behind on either planet began to interbreed and began a generation of the Allan-Tomo race. These children never knew the struggle of war. The ones old enough to remember taught the children a game to serve as a reminder of their history
 
 --------------------------------------------------------------------------------------------------------------------------
 
 #**Pong Invaders:**#
 
 ##The Struggle that Never Ended:##
+Hatred between the Allans and Tomo may have ended, but the war never did. Pong Invaders is the sport that was passed down to remind the future generations of the past and look forward to the future...
 
 --------------------------------------------------------------------------------------------------------------------------
 
