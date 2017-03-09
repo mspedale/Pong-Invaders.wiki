@@ -14,7 +14,7 @@ This page lists the credits of those who contributed to the Pong Invaders projec
 
 [Matthew Spedale](https://github.com/mspedale) (CSC): Team Leader, Sound & Music Designer
 
-[Jeffery Tolliver](https://github.com/jtolli2) (CSC): Programmer, Sound & Music Designer
+[Jeffrey Tolliver](https://github.com/jtolli2) (CSC): Programmer, Sound & Music Designer
 
 Patrick Richardson: Bit Junkie Logo Designer
 
