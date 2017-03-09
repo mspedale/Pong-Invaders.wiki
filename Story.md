@@ -16,6 +16,7 @@ Intro to planet Tomo
 --------------------------------------------------------------------------------------------------------------------------
 
 #**Manifest Destiny:**#
+The antecedents to war
 
 ##Expansion of the Tomo:##
 Technological advancements allowed the Tomo to explore space
@@ -27,8 +28,9 @@ The Tomo discovered the planet of Allan and sent their elite to claim Allan
 
 #**Dark Ages:**#
 
+
 ##Danger From Below:##
-Despite the superior technology of the Tomo, the Allans overwhelmed the initial group of Tomo 
+Despite the superior technology of the Tomo, the Allans overwhelmed the initial group of Tomo. The failure of the initial invasion caused both sides to mobilize 
 
 ##The Standstill:##
 Increased reinforcements of Tomo met with the Allans' adoption of Tomo technology. Both planets were subject to invasion and eventually neither side could make any headway
