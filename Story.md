@@ -27,7 +27,7 @@ The Tomo discovered the planet of Allan and sent their elite to claim Allan
 --------------------------------------------------------------------------------------------------------------------------
 
 #**Dark Ages:**#
-
+The war that deteriorated both planets 
 
 ##Danger From Below:##
 Despite the superior technology of the Tomo, the Allans overwhelmed the initial group of Tomo. The failure of the initial invasion caused both sides to mobilize 
@@ -38,6 +38,7 @@ Increased reinforcements of Tomo met with the Allans' adoption of Tomo technolog
 --------------------------------------------------------------------------------------------------------------------------
 
 #**Memories:**#
+The period of rebuilding the planets
 
 ##Restoration of Peace:##
 Both planets' resources dwindled so an armistice had been made to prevent both races from further suffering
@@ -48,6 +49,7 @@ Years after the armistice, Allans and Tomo left behind on either planet began to
 --------------------------------------------------------------------------------------------------------------------------
 
 #**Pong Invaders:**#
+The sport both planets compete in to maintain peace
 
 ##The Struggle that Never Ended:##
 Hatred between the Allans and Tomo may have ended, but the war never did. Pong Invaders is the sport that was passed down to remind the future generations of the past and look forward to the future...
