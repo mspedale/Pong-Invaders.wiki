@@ -1,13 +1,12 @@
 The Motherships:
-![](https://github.com/mspedale/Pong-Invaders/blob/master/motherships.jpg)
-
-![](https://github.com/mspedale/Pong-Invaders/blob/master/motherships%202.jpg)
 
 The Player:
+![](https://github.com/mspedale/Pong-Invaders/blob/master/Art/mothership%201.png)
+![](https://github.com/mspedale/Pong-Invaders/blob/master/Art/mothership%202.png)
 
 The enemies:
 
 The background:
-![https://github.com/mspedale/Pong-Invaders/blob/master/backgound.jpg](https://github.com/mspedale/Pong-Invaders/blob/master/backgound.jpg)
+![](https://github.com/mspedale/Pong-Invaders/blob/master/Art/background.jpg)
 
 The powerups:
