@@ -4,7 +4,7 @@ The Motherships:
 
 The Player:
 ![](https://github.com/mspedale/Pong-Invaders/blob/master/Art/player%201.png)
-https://github.com/mspedale/Pong-Invaders/blob/master/Art/player%202.png
+![](https://github.com/mspedale/Pong-Invaders/blob/master/Art/player%202.png)
 ![](https://github.com/mspedale/Pong-Invaders/blob/master/Art/grey%20old%20version.png)
 
 The Drones:
